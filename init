@@ -2,7 +2,10 @@
 
 CONDA_CANDIDATES=("/c/Users/$USERNAME/anaconda3"
                     "/c/Users/$USERNAME/Anaconda"
-                    "/c/Users/$USERNAME/miniconda")
+                    "/c/Users/$USERNAME/miniconda"
+                    "/c/Anaconda"
+                    "/c/anaconda3"
+                    "/c/miniconda")
 
 QUARTO_CANDIDATES=("/c/Program Files/Quarto/bin"
 "/c/Program Files/RStudio/resources/app/bin/quarto/bin")
